@@ -222,9 +222,9 @@ export const SERVICES: ServiceItem[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: 'exp-1',
-    role: 'Junior Full Stack Developer',
+    role: 'Full Stack Developer',
     company: 'Interlock Solutions',
-    period: 'May 2025 — Present',
+    period: 'May 2025 — Nov 2026',
     location: 'India',
     highlights: [
       'Developed and enhanced business applications to support operational workflows and customer-facing services.',
@@ -236,7 +236,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Enhanced system responsiveness through query optimization, efficient data handling, and performance improvements.',
       'Contributed to successful releases by resolving critical issues, maintaining code quality, and supporting feature enhancements.',
     ],
-    stack: ['React', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'MySQL', 'MongoDB', 'Nginx'],
+    stack: ['React', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'MySQL', 'Nginx'],
   },
   {
     id: 'exp-2',
@@ -255,7 +255,7 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const CV_DATA: CvData = {
   name: 'Jagadeesan',
-  role: 'Junior Full Stack Developer',
+  role: 'Full Stack Developer',
   email: 'iamjagadeesan2001@gmail.com',
   phone: '+91 80566 74772',
   phoneHref: 'tel:+918056674772',
@@ -266,7 +266,7 @@ export const CV_DATA: CvData = {
   portfolioLabel: 'iamjagadeesan.github.io/Portfolio',
   portfolioUrl: 'https://iamjagadeesan.github.io/Portfolio',
   summary:
-    'Junior Full Stack Developer with hands-on experience building scalable web applications using React, Next.js, Node.js, Express, MySQL, MongoDB and Nginx. Experienced in developing business solutions across e-commerce and corporate platforms, optimizing application performance, and collaborating in agile teams. Passionate about building clean, user-focused software and continuously improving technical skills.',
+    'Full Stack Developer with hands-on experience building scalable web applications using React, Next.js, Node.js, Express, MySQL, MongoDB and Nginx. Experienced in developing business solutions across e-commerce and corporate platforms, optimizing application performance, and collaborating in agile teams. Passionate about building clean, user-focused software and continuously improving technical skills.',
   technicalSkills: [
     {
       category: 'Frontend',
